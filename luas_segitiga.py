@@ -5,7 +5,7 @@
 def hitung_luas(alas, tinggi):
     return 0.5 * alas * tinggi
 
-print("=== PROGRAM LUAS SEGITIGA ===")
+print("=== KALKULATOR LUAS SEGITIGA (VERSI 2) ===")
 print("Dibuat oleh: Deni Apriliawan")
 
 try:
@@ -14,6 +14,6 @@ try:
     if alas <= 0 or tinggi <= 0:
         print("Alas dan tinggi harus lebih dari 0.")
     else:
-        print("Luas segitiga =", hitung_luas(alas, tinggi), "cm2")
+        print("Hasil perhitungan luas segitiga adalah", hitung_luas(alas, tinggi), "cm2")
 except ValueError:
     print("Input harus berupa angka.")
